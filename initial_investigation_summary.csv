@@ -1,0 +1,2 @@
+rows,columns,numerical_columns,categorical_columns,missing_cells,duplicate_rows,target_counts
+918,12,7,5,0,0,"{1: 508, 0: 410}"
